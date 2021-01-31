@@ -1,5 +1,5 @@
 # Materia: Arquitectura de aplicaciones 
-# Docente: Jorge Lopez
+# Docente: Jorge López
 ## Autor: Xavier Quevedo
 
 La presente WIKI, se va enfocar en explicar patrones de diseño como grandes categorías Creacionales, Estructurales y Comportamiento.
@@ -17,11 +17,9 @@ Se seguirá una plantilla para dar explicación e intentar abarcar lo mas esenci
 
 ## Estructura de la WIKI
 1. Creacionales
-   > **Abstract Factory ** "Fabrica Abstracta" y **Singleton**
+   > **Abstract Factory** "Fabrica Abstracta" y **Singleton**
 2. Estructurales
-   > **Adapter**
-   > 2.2. 
+   > **Adapter** y **Definir**
 3. Comportamiento
-   > 3.1.
-   > 3.2.  
+   > **Definir** y **Definir**  
  
