@@ -10,7 +10,7 @@ Como breve introducción se explicara de forma general lo que son los **patrones
 "Es un patrón de diseño que nos permite producir familias de objetos relacionados sin especificar sus clases concretas. Se lo"
  
 > 4. Donde utilizarlo;
-Se busca implementar "interfaces abstractas o clases abstractas" para crear objetos relacionados que son sean independientes de donde se piensa implementarlos por poner "Un ejemplo podría ser un adaptador para bases de datos distintas como: _Oracle_, _MySQL_ etc. Otro ejemplo una pasarela de pago en linea _Paypal_, _Tarjeta_ _de_ _Debito_ _o_ _Crédito._"
+Se busca implementar "interfaces abstractas o clases abstractas" para crear objetos relacionados que sean independientes de donde se piensa implementarlos por poner "Un ejemplo podría ser un adaptador para bases de datos distintas como: _Oracle_, _MySQL_ etc. Otro ejemplo una pasarela de pago en linea _Paypal_, _Tarjeta_ _de_ _Debito_ _o_ _Crédito._"
 
 > 5. Beneficios; 
 "El cliente no conoce las clases especificas y concretas que son instanciadas"
