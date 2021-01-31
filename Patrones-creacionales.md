@@ -8,7 +8,7 @@ Nos sirven para la creación de grupos o familias _objetos_ , permitiendo crear 
 "Objetos" 
  
 > 3. Definición;
-"Proporcionar una interfaz para crear grupos o familias de objetos relacionados o dependientes sin mencionar sus clases concretas"
+"Proporcionar una interfaz para crear grupos o familias de objetos relacionados o dependientes sin mencionar sus clases concretas, se consigue utilizando _encapsulamiento_ "
 "Es un patrón de diseño que nos permite producir familias o grupos de objetos relacionados sin especificar sus clases concretas. Se lo"
  
 > 4. Donde utilizarlo;
@@ -23,7 +23,11 @@ Se busca implementar "interfaces abstractas o clases abstractas" para crear obje
 "Se crean sistemas altamente dependientes"
 
 > 7. Estructura UML
+Se presenta el diagrama UML obtenido de [Figura 1](https://ptgmedia.pearsoncmg.com/images/excA_9780201633610/elementLinks/pg88fig01.jpg)
+![Abstract Factory](https://ptgmedia.pearsoncmg.com/images/excA_9780201633610/elementLinks/pg88fig01.jpg)
+
 Se presenta un ejemplo de la implementación de este patrón.
+
 ![Ejemplo de "Fabrica Abstracta"](https://ptgmedia.pearsoncmg.com/images/excA_9780201633610/elementLinks/pg87fig01.jpg)
 
 # Segundo patrón creacional seleccionado;
