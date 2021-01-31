@@ -14,8 +14,7 @@ Nos sirven para la creación de grupos o familias _objetos_, p
  
 > 4. Donde utilizarlo;
 Este patrón puede ser utilizado, cuando se desee conseguir un sistema independiente (de como se crean, componen los "productos"), configurar múltiples familias de "productos" para utilizarlos en conjunto y por ultimo proporcionar una "biblioteca de clases de los productos y desee solo mostrar las interfaces y no las implementaciones".
-* los productos de 
-Se busca implementar "interfaces abstractas o clases abstractas" para crear objetos relacionados que sean independientes de donde se piensa implementarlos por poner "Un ejemplo podría ser un adaptador para bases de datos distintas como: _Oracle_, _MySQL_ etc. Otro ejemplo una pasarela de pago en linea _Paypal_, _Tarjeta_ _de_ _Debito_ _o_ _Crédito._"
+Se busca implementar interfaces o clases abstractas para crear objetos relacionados que sean independientes de donde se implementara por poner "Un ejemplo podría ser un adaptador para bases de datos distintas como: _Oracle_, _MySQL_ etc. Otro ejemplo una pasarela de pago en linea _Paypal_, _Tarjeta_ _de_ _Debito_ _o_ _Crédito._"
 
 > 5. Beneficios; 
 "El cliente no conoce las clases especificas y concretas que son instanciadas"
@@ -34,11 +33,13 @@ Se presenta un ejemplo de la implementación de este patrón obtenido [5].
 # Segundo patrón creacional seleccionado;
 
 > 1. Nombre; "Singleton"
-> 2. Nivel de aplicación 
-> 3. Definición 
+
+> 2. Nivel de aplicación; Clase 
+> 3. Definición [6]; Es un patrón que restringe la instanciación de una clase a una instancia única.
 > 4. Donde utilizarlo; Un ejemplo de utilización puede ser para registros de "logs", colas de impresión 
 > 5. Beneficios
-> 6. Inconvenientes
+> 6. Inconvenientes; Al tener que instanciar las variables globales, se puede caer instanciaciones innecesarias (consumo de cache).
+
 > 7. Estructura UML
 
 
@@ -49,4 +50,5 @@ Se presenta un ejemplo de la implementación de este patrón obtenido [5].
 [3] https://ed.team/blog/patrones-de-diseno-creacionales
 [4] http://eii.ucv.cl/pers/guidi/cursos/estructuras/pdf/DesignPatternEs-001.pdf
 [5] http://artemisa.unicauca.edu.co/~ahurtado/ingsoftware/PatronFabricaAbstracta.pdf
+[6] https://en.wikipedia.org/wiki/Singleton_pattern
 
