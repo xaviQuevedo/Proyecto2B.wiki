@@ -18,7 +18,7 @@ Se seguirá una plantilla, obtenida de Recursos proporcionados por el docente, p
 
 ## Estructura de la wiki
 1. Creacionales
-   > **Abstract Factory** "Fabrica Abstracta" y **Singleton**
+   > **Abstract Factory** "Fábrica Abstracta" y **Singleton**
 2. Estructurales
    > **Adapter** y **Definir**
 3. Comportamiento
