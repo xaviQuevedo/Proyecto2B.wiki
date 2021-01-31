@@ -17,12 +17,12 @@ Se seguirá una plantilla para dar explicación e intentar abarcar lo mas esenci
 
 ## Estructura de la WIKI
 1. Creacionales
-   1.1 Abstract Factory "Fabrica Abstracta"
-   1.2 Singleton
+   1.1. Abstract Factory "Fabrica Abstracta"
+   1.2. Singleton
 2. Estructurales
-   2.1 Adapter
-   2.2 
+   2.1. Adapter
+   2.2. 
 3. Comportamiento
-   3.1
-   3.2  
+   3.1.
+   3.2.  
  
