@@ -21,7 +21,7 @@ Se busca implementar interfaces o clases abstractas para crear objetos relaciona
 "Se crean sistemas altamente dependiente; por ejemplo cuando se añade un nuevo o se cambian los productos que existen afectaría a las familias de productos ya creadas."
 
 > 7. Estructura UML
-Se presenta el diagrama UML obtenido de Wikipedia [Abstract Factory](https://upload.wikimedia.org/wikipedia/commons/b/b7/Diagrama_Abstract_Factory.png)
+Se presenta el diagrama UML obtenido de Wikipedia ![Abstract Factory](https://upload.wikimedia.org/wikipedia/commons/b/b7/Diagrama_Abstract_Factory.png)
 
 
 Se presenta un ejemplo de la implementación de este patrón obtenido [5].
