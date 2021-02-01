@@ -15,13 +15,13 @@ Este patrón puede ser utilizado, cuando se desee conseguir un sistema independi
 Se busca implementar interfaces o clases abstractas para crear objetos relacionados que sean independientes de donde se implementara por poner "Un ejemplo podría ser un adaptador para bases de datos distintas como: _Oracle_, _MySQL_ etc. Otro ejemplo una pasarela de pago en linea _Paypal_, _Tarjeta_ _de_ _Debito_ _o_ _Crédito._"
 
 > 5. Beneficios; 
-"El cliente no conoce las clases especificas y concretas que son instanciadas"
+"El cliente no conoce las clases especificas y concretas que son instanciadas, Se lo utiliza en "
 
 > 6. Inconvenientes
-"Se crean sistemas altamente dependientes"
+"Se crean sistemas altamente dependiente; por ejemplo cuando se añade un nuevo o se cambian los productos que existen afectaría a las familias de productos ya creadas."
 
 > 7. Estructura UML
-Se presenta el diagrama UML obtenido de [Figura 1](https://ptgmedia.pearsoncmg.com/images/excA_9780201633610/elementLinks/pg88fig01.jpg)
+Se presenta el diagrama UML obtenido de Wikipedia [Figura 1](https://upload.wikimedia.org/wikipedia/commons/b/b7/Diagrama_Abstract_Factory.png)
 ![Abstract Factory](https://ptgmedia.pearsoncmg.com/images/excA_9780201633610/elementLinks/pg88fig01.jpg)
 
 Se presenta un ejemplo de la implementación de este patrón obtenido [5].
@@ -51,3 +51,5 @@ Se presenta un ejemplo de la implementación de este patrón obtenido [5].
 [6] https://en.wikipedia.org/wiki/Singleton_pattern
 
 https://www.ecotec.edu.ec/documentacion/investigaciones/docentes_y_directivos/articulos/6177_TRECALDE_00294.pdf
+
+https://www.youtube.com/watch?v=LIeyOchFu6U
