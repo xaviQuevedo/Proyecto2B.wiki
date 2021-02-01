@@ -1,4 +1,4 @@
-Los patrones de **creación** se enfocan del proceso de creación de un objeto.
+Los patrones de **creación** nos proveen soluciones que se enfocan al proceso de creación de un objeto. Logrando un sistema independiente de como sus objetos son creados.
 
 > 1. Nombre; 
 "Abstract Factory"
@@ -16,7 +16,8 @@ Los patrones de **creación** se enfocan del proceso de creación de un objeto.
 Se busca implementar interfaces o clases abstractas para crear objetos relacionados que sean independientes de donde se implementara por poner "Un ejemplo podría ser un adaptador para bases de datos distintas como: _Oracle_, _MySQL_ etc. Siguiendo con el ejemplo de las Bases de Datos una pasarela de pago en linea _Paypal_, _Tarjeta_ _de_ _Debito_ _o_ _Crédito._"
 
 > 5. Beneficios; 
-"El cliente no conoce las clases especificas y concretas que son instanciadas, Se lo utiliza para crear familias de diferentes objetos."
+"El cliente no conoce las clases especificas y concretas que son instanciadas,
+Se lo utiliza para crear familias de diferentes objetos y son compatibles entre si."
 
 > 6. Inconvenientes
 "Se crean sistemas altamente dependientes; por ejemplo cuando se añade un nuevo o se cambian los productos que existen afectaría a las familias de productos ya creadas."
@@ -33,14 +34,15 @@ Se presenta un ejemplo de la implementación de este patrón obtenido [5].
 
 > 1. Nombre; "Singleton"
 
-> 2. Nivel de aplicación; Clase 
-> 3. Definición [6]; Es un patrón que restringe la instanciación de una clase a una instancia única.
-> 4. Donde utilizarlo; Un ejemplo de utilización puede ser para registros de "logs", colas de impresión 
-> 5. Beneficios; 
-> 6. Inconvenientes; Al tener que instanciar las variables globales, se puede caer instanciaciones innecesarias (consumo de cache).
+> 2. Nivel de aplicación; Objetos
+> 3. Definición [Si]; Es un patrón que garantiza que una clase "objeto" tenga una única instancia, proporcionando un acceso global a la clase instanciada.
+> 4. Donde utilizarlo; Un ejemplo de utilización puede ser para registros de informacion por ejemplo los "logs" de un sistema, colas de impresión 
+> 5. Beneficios; Mayor control de acceso a recursos compartido (archivos, bases de datos etc),
+> 6. Inconvenientes; Al tener que instanciar las variables globales, se puede caer instanciaciones innecesarias (consumo de cache.
 
 > 7. Estructura UML
 
+Un ejemplo seria el siguiente en el cual se distinge la dado que 
 
 > Recursos para su explicación;
 
@@ -48,9 +50,14 @@ Se presenta un ejemplo de la implementación de este patrón obtenido [5].
 [2] https://www.informit.com/articles/article.aspx?p=1398599 
 [3] https://ed.team/blog/patrones-de-diseno-creacionales
 [4] http://eii.ucv.cl/pers/guidi/cursos/estructuras/pdf/DesignPatternEs-001.pdf
-[5] http://artemisa.unicauca.edu.co/~ahurtado/ingsoftware/PatronFabricaAbstracta.pdf
+[5] http://artemisa.unicauca.edu.co/~ahurtado/ingsoftware/PatronFabricaAbstracta.pdf 
+    https://refactoring.guru/es/design-patterns/abstract-factory/python/example
+    https://www.ecotec.edu.ec/documentacion/investigaciones/docentes_y_directivos/articulos/6177_TRECALDE_00294.pdf
+    https://refactoring.guru/es/design-patterns/abstract-factory
+
+==============================
 [6] https://en.wikipedia.org/wiki/Singleton_pattern
 
-https://www.ecotec.edu.ec/documentacion/investigaciones/docentes_y_directivos/articulos/6177_TRECALDE_00294.pdf
-
+[Si] https://refactoring.guru/es/design-patterns/singleton
 https://www.youtube.com/watch?v=LIeyOchFu6U
+
