@@ -1,6 +1,4 @@
-Como breve introducción se explicara de forma general lo que son los **patrones creacionales.**
-La toma de decisiones se la hace mediante herencia y delegación 
-Nos sirven para la creación de grupos o familias _objetos_, p
+Los patrones de **creación** se enfocan del proceso de creación de un objeto.
 
 > 1. Nombre; 
 "Abstract Factory"
@@ -51,3 +49,5 @@ Se presenta un ejemplo de la implementación de este patrón obtenido [5].
 [4] http://eii.ucv.cl/pers/guidi/cursos/estructuras/pdf/DesignPatternEs-001.pdf
 [5] http://artemisa.unicauca.edu.co/~ahurtado/ingsoftware/PatronFabricaAbstracta.pdf
 [6] https://en.wikipedia.org/wiki/Singleton_pattern
+
+https://www.ecotec.edu.ec/documentacion/investigaciones/docentes_y_directivos/articulos/6177_TRECALDE_00294.pdf
