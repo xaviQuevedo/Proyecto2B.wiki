@@ -5,8 +5,8 @@
 La presente WIKI, se va enfocar en explicar patrones de diseño como grandes categorías tenemos a los Creacionales, Estructurales y de Comportamiento.
 Se seguirá una plantilla, obtenida de Recursos proporcionados por el docente, para dar explicación e intentar abarcar lo mas esencial de cada patrón seleccionado:
 
-1. Nombre
-2. Nivel de aplicación 
+1. Nombre "Solo en Ingles"
+2. Nivel de aplicación;
 3. Definición 
 4. Donde utilizarlo 
 5. Beneficios
