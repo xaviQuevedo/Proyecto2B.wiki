@@ -8,10 +8,10 @@ Los patrones de **creación** se enfocan del proceso de creación de un objeto.
  
 > 3. Definición;
 "Proporcionar una interfaz para crear grupos o familias de objetos relacionados o dependientes sin mencionar sus clases concretas, se consigue utilizando _encapsulamiento_ y _instanciación_ "
-"Es un patrón de diseño que nos permite producir familias o grupos de objetos relacionados sin especificar sus clases concretas. Se lo"
  
 > 4. Donde utilizarlo;
-Este patrón puede ser utilizado, cuando se desee conseguir un sistema independiente (de como se crean, componen los "productos"), configurar múltiples familias de "productos" para utilizarlos en conjunto y por ultimo proporcionar una "biblioteca de clases de los productos y desee solo mostrar las interfaces y no las implementaciones".
+> 4.1 Este patrón puede ser utilizado, cuando se desee conseguir un sistema independiente (de como se crean, componen los "productos")
+> 4.2 configurar múltiples familias de "productos" para utilizarlos en conjunto y por ultimo proporcionar una "biblioteca de clases de los productos y desee solo mostrar las interfaces y no las implementaciones".
 Se busca implementar interfaces o clases abstractas para crear objetos relacionados que sean independientes de donde se implementara por poner "Un ejemplo podría ser un adaptador para bases de datos distintas como: _Oracle_, _MySQL_ etc. Otro ejemplo una pasarela de pago en linea _Paypal_, _Tarjeta_ _de_ _Debito_ _o_ _Crédito._"
 
 > 5. Beneficios; 
