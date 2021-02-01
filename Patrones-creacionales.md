@@ -37,7 +37,7 @@ Se presenta un ejemplo de la implementación de este patrón obtenido [5].
 > 2. Nivel de aplicación; Clase 
 > 3. Definición [6]; Es un patrón que restringe la instanciación de una clase a una instancia única.
 > 4. Donde utilizarlo; Un ejemplo de utilización puede ser para registros de "logs", colas de impresión 
-> 5. Beneficios
+> 5. Beneficios; 
 > 6. Inconvenientes; Al tener que instanciar las variables globales, se puede caer instanciaciones innecesarias (consumo de cache).
 
 > 7. Estructura UML
@@ -51,4 +51,3 @@ Se presenta un ejemplo de la implementación de este patrón obtenido [5].
 [4] http://eii.ucv.cl/pers/guidi/cursos/estructuras/pdf/DesignPatternEs-001.pdf
 [5] http://artemisa.unicauca.edu.co/~ahurtado/ingsoftware/PatronFabricaAbstracta.pdf
 [6] https://en.wikipedia.org/wiki/Singleton_pattern
-
