@@ -6,7 +6,7 @@ La presente WIKI, se va enfocar en explicar patrones de diseño como grandes cat
 Se seguirá una plantilla, obtenida de Recursos proporcionados por el docente, para dar explicación e intentar abarcar lo mas esencial de cada patrón seleccionado:
 
 1. Nombre "Solo en Ingles"
-2. Nivel de aplicación;
+2. Nivel de aplicación "Si se implementa en un _objeto_ o _clase_"
 3. Definición 
 4. Donde utilizarlo 
 5. Beneficios
