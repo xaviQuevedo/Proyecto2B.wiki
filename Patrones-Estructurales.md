@@ -1,1 +1,1 @@
-patrones estructurales
+Los patrones **estructurales** se preocupan de como las clases y objetos se componen para formar estructuras de mayor tamaño.
