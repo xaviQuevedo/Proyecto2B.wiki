@@ -10,7 +10,7 @@ Los patrones de **creación** nos proveen soluciones que se enfocan al proceso d
 "Proporcionar una interfaz para crear grupos o familias de objetos relacionados o dependientes sin mencionar sus clases concretas, se consigue utilizando _encapsulamiento_ y _instanciación_ "
  
 > 4. Donde utilizarlo;
-> 4.1. Este patrón puede ser utilizado, cuando se desee conseguir un sistema independiente en el aspecto como se crean, se componen y la representación de los productos (Al cliente no le interesa conocer aspectos de las clases).
+> 4.1. Este patrón puede ser utilizado, cuando se desee conseguir un sistema independiente en el aspecto como se crean, se componen y la representación de los productos.
 
 > 4.2. configurar múltiples familias de "productos" para utilizarlos en conjunto y por ultimo proporcionar una "biblioteca de clases de los productos y desee solo mostrar las interfaces y no las implementaciones".
 Se busca implementar interfaces o clases abstractas para crear objetos relacionados que sean independientes de donde se implementara por poner "Un ejemplo podría ser un adaptador para bases de datos distintas como: _Oracle_, _MySQL_ etc. Siguiendo con el ejemplo de las Bases de Datos una pasarela de pago en linea _Paypal_, _Tarjeta_ _de_ _Debito_ _o_ _Crédito._"
@@ -20,7 +20,7 @@ Se busca implementar interfaces o clases abstractas para crear objetos relaciona
 Se lo utiliza para crear familias de diferentes objetos y son compatibles entre si."
 
 > 6. Inconvenientes
-"Se crean sistemas altamente dependientes; por ejemplo cuando se añade un nuevo o se cambian los productos que existen afectaría a las familias de productos ya creadas."
+"Se crean sistemas altamente dependientes; por ejemplo cuando se añade un nuevo o se cambian los productos que existen afecta a las familias de productos ya creadas."
 
 > 7. Estructura UML
 Se presenta el diagrama UML obtenido de Wikipedia ![Abstract Factory](https://upload.wikimedia.org/wikipedia/commons/b/b7/Diagrama_Abstract_Factory.png)
