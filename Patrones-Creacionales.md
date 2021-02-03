@@ -9,7 +9,7 @@ Los patrones de **creación** nos proveen soluciones que se enfocan al proceso d
  
 > 3. Definición;
 "Patrón de diseño que provee una interficie o interfaz para crear familias de objetos relacionados o dependientes sin especificar su clase concreta."
- "Proporcionar una interfaz para crear grupos o familias de objetos relacionados o dependientes sin mencionar sus clases concretas, se consigue utilizando _encapsulamiento_ y _instanciación_ "
+ "Proporcionar una interfaz para crear grupos o familias de objetos relacionados o dependientes sin mencionar sus clases concretas, se consigue utilizando _polimorfismo_ y _instanciación_ "
  
 > 4. Donde utilizarlo;
 "Cuando se desee conseguir un sistema independiente en el aspecto de creación, como se componen y la representación de los productos."
@@ -27,17 +27,20 @@ Se busca implementar interfaces o clases abstractas para crear objetos relaciona
 
 > 7. Estructura UML
 Se presenta el diagrama UML obtenido de Wikipedia ![Abstract Factory](https://upload.wikimedia.org/wikipedia/commons/b/b7/Diagrama_Abstract_Factory.png)
-
-
 Se presenta un ejemplo de la implementación de este patrón obtenido [5].
 
 ![Ejemplo de "Fabrica Abstracta"](https://ptgmedia.pearsoncmg.com/images/excA_9780201633610/elementLinks/pg87fig01.jpg)
+
+> 8. Recursos
+"Un ejemplo de **Abstract Factory** se ve en el juego popular de _Super_ _Mario_ _Bros_ _Maker_ y su evolución en el tiempo, enfocado en el ámbito visual donde se combina gráficos, por temas  de distintas dispositivos en los que puede jugar _Mario_ _Bros_, por ejemplo las tuberías, las monedas etc."
+"Otro ejemplo podría ser como las aplicaciones cambien de visualización (día o noche)"
+ 
 
 # Segundo patrón creacional seleccionado;
 
 > 1. Nombre; 
 "Singleton"
-"También conocido como instancia unica"
+"También conocido como instancia única"
 > 2. Nivel de aplicación; Objetos
 > 3. Definición [Si]; Es un patrón que garantiza que una clase "objeto" tenga una única instancia, proporcionando un acceso global a la clase instanciada.
 > 4. Donde utilizarlo; Un ejemplo de utilización puede ser para registros de informacion por ejemplo los "logs" de un sistema, colas de impresión 
@@ -50,7 +53,6 @@ Un ejemplo seria el siguiente en el cual se distinge la dado que
 
 > Recursos para explicación de los patrones _Abstract_ _Factory_ y _Singleton_;
 
-Un ejemplo de **Abstract Factory** se lo ve en juego popular de _Mario_ _Bros_, enfocado en el ambito visual donde se combina graficos de distintas dispositivos en los que puede jugar _Mario_ _Bros_
 
 https://www.youtube.com/watch?v=CVlpjFJN17U (Abstract Factory/Patrones de diseño)
 
