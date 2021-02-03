@@ -8,7 +8,8 @@ Los patrones de **creación** nos proveen soluciones que se enfocan al proceso d
 "Objetos" 
  
 > 3. Definición;
-"Proporcionar una interfaz para crear grupos o familias de objetos relacionados o dependientes sin mencionar sus clases concretas, se consigue utilizando _encapsulamiento_ y _instanciación_ "
+"Patrón de diseño que provee una interficie o interfaz para crear familias de objetos relacionados o dependientes sin especificar su clase concreta."
+ "Proporcionar una interfaz para crear grupos o familias de objetos relacionados o dependientes sin mencionar sus clases concretas, se consigue utilizando _encapsulamiento_ y _instanciación_ "
  
 > 4. Donde utilizarlo;
 "Cuando se desee conseguir un sistema independiente en el aspecto de creación, como se componen y la representación de los productos."
@@ -48,6 +49,11 @@ Se presenta un ejemplo de la implementación de este patrón obtenido [5].
 Un ejemplo seria el siguiente en el cual se distinge la dado que 
 
 > Recursos para explicación de los patrones _Abstract_ _Factory_ y _Singleton_;
+
+Un ejemplo de **Abstract Factory** se lo ve en juego popular de _Mario_ _Bros_, enfocado en el ambito visual donde se combina graficos de distintas dispositivos en los que puede jugar _Mario_ _Bros_
+
+https://www.youtube.com/watch?v=CVlpjFJN17U (Abstract Factory/Patrones de diseño)
+
 
 [1] https://en.wikipedia.org/wiki/Abstract_factory_pattern*
 [2] https://www.informit.com/articles/article.aspx?p=1398599 
