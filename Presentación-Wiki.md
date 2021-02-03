@@ -7,12 +7,12 @@ Se selecciono una plantilla, obtenida de recursos proporcionados por el docente,
 
 1. Nombre "Solo en Ingles"
 2. Nivel de aplicación "Si se implementa en un _objeto_ o _clase_"
-3. Definición 
-4. Donde utilizarlo 
-5. Beneficios
-6. Inconvenientes
-7. Estructura UML
-8. Recursos para su explicación
+3. Definición "Especificación formal del patrón"
+4. Donde utilizarlo "Donde se lo puede implementar"
+5. Beneficios "Ventajas de utilizar el patrón"
+6. Inconvenientes "Desventajas de utilizar el patrón"
+7. Estructura UML "Un diagrama de clases"
+   Recursos para su explicación "Enlaces, Videos, Blogs etc."
 
 El lenguaje de programación seleccionado para explicar mediante código es **Pyton**
 
