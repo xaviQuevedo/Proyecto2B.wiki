@@ -2,7 +2,7 @@
 # Docente: Jorge López
 ## Autor: Xavier Quevedo
 
-La presente WIKI, se va enfocar a recopilar información sobre los patrones de diseño como grandes categorías tenemos a los Creacionales, Estructurales y de Comportamiento.
+La presente WIKI, se enfoca a recopilar información sobre los patrones de diseño como grandes categorías tenemos a los **Creacionales**, **Estructurales** y de **Comportamiento.**
 Se selecciono una plantilla, obtenida de recursos proporcionados por el docente, para dar explicación e intentar abarcar lo mas esencial de cada patrón seleccionado:
 
 1. Nombre "Solo en Ingles"
