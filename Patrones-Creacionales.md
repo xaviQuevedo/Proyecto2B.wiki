@@ -47,7 +47,7 @@ Se presenta un ejemplo de la implementación de este patrón obtenido [5].
 
 Un ejemplo seria el siguiente en el cual se distinge la dado que 
 
-> Recursos para su explicación;
+> Recursos para explicación de los patrones _Abstract_ _Factory_ y _Singleton_;
 
 [1] https://en.wikipedia.org/wiki/Abstract_factory_pattern*
 [2] https://www.informit.com/articles/article.aspx?p=1398599 
