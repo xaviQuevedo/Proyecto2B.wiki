@@ -1,5 +1,4 @@
-Los patrones de **creación** nos proveen soluciones que se enfocan al proceso de creación de un objeto. Logrando un sistema independiente de como sus objetos son creados.
-
+Los patrones de **creación** tiene como finalidad de la creación de objetos y sean independientes de las clases abstractas.
 > 1. Nombre; 
 "Abstract Factory"
 "También mencionado como KIT"
@@ -39,9 +38,8 @@ Se presenta un ejemplo de la implementación de este patrón obtenido [5].
 # Segundo patrón creacional seleccionado;
 
 > 1. Nombre; 
-"Singleton"
-"También conocido como instancia única"
-> 2. Nivel de aplicación; Objetos
+"Singleton" "También conocido como instancia única"
+> 2. Nivel de aplicación; "Objetos"
 > 3. Definición [Si]; Es un patrón que garantiza que una clase "objeto" tenga una única instancia, proporcionando un acceso global a la clase instanciada.
 > 4. Donde utilizarlo; Un ejemplo de utilización puede ser para registros de informacion por ejemplo los "logs" de un sistema, colas de impresión 
 > 5. Beneficios; Mayor control de acceso a recursos compartido (archivos, bases de datos etc),
