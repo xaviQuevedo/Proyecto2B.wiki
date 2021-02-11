@@ -1,4 +1,5 @@
-Los patrones de **creación** tiene como finalidad de la creación de objetos y sean independientes de las clases abstractas.
+Los patrones de **creación** tiene como finalidad la creación de objetos y dichos  independientes de las clases abstractas.
+
 > 1. Nombre; 
 "Abstract Factory"
 "También mencionado como KIT"
@@ -7,7 +8,7 @@ Los patrones de **creación** tiene como finalidad de la creación de objetos y 
 "Objetos" 
  
 > 3. Definición;
-"Patrón de diseño que provee una interficie o interfaz para crear familias de objetos relacionados o dependientes sin especificar su clase concreta."
+"Patrón de diseño que provee una interfaz para crear familias de objetos relacionados o dependientes sin especificar su clase concreta."
  "Proporcionar una interfaz para crear grupos o familias de objetos relacionados o dependientes sin mencionar sus clases concretas, se consigue utilizando _polimorfismo_ y _instanciación_ "
  
 > 4. Donde utilizarlo;
