@@ -13,7 +13,8 @@ Los patrones **estructurales** se preocupan de conectar las clases y objetos se 
 5. Beneficios; "Ventajas de utilizar el patrón"
 6. Inconvenientes;"Desventajas de utilizar el patrón"
 7. Estructura UML;
-> Se presenta el diagrama UML ![UML "Adapter"](https://www.tutorialspoint.com/design_pattern/images/adapter_pattern_uml_diagram.jpg).
+> Se presenta el diagrama UML 
+![UML "Adapter"](https://www.tutorialspoint.com/design_pattern/images/adapter_pattern_uml_diagram.jpg).
 
 
 1. Nombre: Decorator.
