@@ -32,7 +32,7 @@ Los patrones de **creación** tiene como finalidad la creación de objetos y dic
 > 2. Nivel de aplicación; 
 > Objetos
 
-> 3. Definición [Si]; 
+> 3. Definición; 
 > Es un patrón que garantiza que una clase "objeto" tenga una única instancia, proporcionando un acceso global a la clase instanciada.
 
 > 4. Donde utilizarlo; 
@@ -45,14 +45,4 @@ Los patrones de **creación** tiene como finalidad la creación de objetos y dic
 > Al tener que instanciar las variables globales, se puede caer instanciaciones innecesarias (consumo de cache.
 
 > 7. Estructura UML;
-
 > Se presenta el diagrama UML ![UML "Singleton"](https://www.tutorialspoint.com/design_pattern/images/singleton_pattern_uml_diagram.jpg)
-> Un ejemplo seria el siguiente en el cual se distingue la dado que 
-
-
-
-https://www.youtube.com/watch?v=CVlpjFJN17U (Abstract Factory/Patrones de diseño)
-
-
-
-
