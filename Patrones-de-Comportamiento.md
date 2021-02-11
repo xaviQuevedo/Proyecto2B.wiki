@@ -31,14 +31,14 @@ Los patrones de *comportamiento* se pueden interpretar como una solución enfoca
 > 3. Definición; 
 > Permite la representación gramática a través del uso de reglas gramaticales y sus interpretaciones. Cada regla es representada como una clase.
 
-> 4. Donde utilizarlo; 
+> 4. Donde utilizarlo(Modificar); 
 > Un ejemplo de utilización puede ser para registros de información por ejemplo los "logs" de un sistema, colas de impresión 
 
-> 5. Beneficios; 
+> 5. Beneficios (Modificar); 
 > Mayor control de acceso a recursos compartido (archivos, bases de datos etc.)
 
-> 6. Inconvenientes; 
+> 6. Inconvenientes(Modificar); 
 > Al tener que instanciar las variables globales, se puede caer instanciaciones innecesarias (consumo de cache.
 
-> 7. Estructura UML;
+> 7. Estructura UML(Modificar);
 > Se presenta el diagrama UML ![UML "Interpreter"](https://sourcemaking.com/files/v2/content/patterns/Interpreter1.png).
