@@ -22,7 +22,7 @@ Los patrones de **creación** tiene como finalidad la creación de objetos y dic
 Se presenta el diagrama UML obtenido de Wikipedia ![Abstract Factory](https://upload.wikimedia.org/wikipedia/commons/b/b7/Diagrama_Abstract_Factory.png)
 Se presenta un ejemplo de la implementación de este patrón obtenido [5].
 
-![Ejemplo de "Fabrica Abstracta"](https://ptgmedia.pearsoncmg.com/images/excA_9780201633610/elementLinks/pg87fig01.jpg)
+![Ejemplo de "Fabrica Abstracta"](https://www.tutorialspoint.com/design_pattern/images/abstractfactory_pattern_uml_diagram.jpg)
 
 
 
