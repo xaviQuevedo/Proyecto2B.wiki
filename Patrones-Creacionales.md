@@ -1,11 +1,8 @@
 Los patrones de **creación** tiene como finalidad la creación de objetos y dichos  independientes de las clases abstractas.
 
-> 1. Nombre; 
-"Abstract Factory"
-"También mencionado como KIT"
+> 1. Nombre; Abstract Factory
 
-> 2. Nivel de aplicación;
-"Objetos" 
+> 2. Nivel de aplicación; Objetos
  
 > 3. Definición;
 "Patrón de diseño que provee una interfaz para crear familias de objetos relacionados o dependientes sin especificar su clase concreta."
@@ -26,12 +23,13 @@ Se busca implementar interfaces o clases abstractas para crear objetos relaciona
 "Se crean sistemas altamente dependientes; por ejemplo cuando se añade un nuevo o se cambian los productos que existen afecta a las familias de productos ya creadas."
 
 > 7. Estructura UML
+
 Se presenta el diagrama UML obtenido de Wikipedia ![Abstract Factory](https://upload.wikimedia.org/wikipedia/commons/b/b7/Diagrama_Abstract_Factory.png)
 Se presenta un ejemplo de la implementación de este patrón obtenido [5].
 
 ![Ejemplo de "Fabrica Abstracta"](https://ptgmedia.pearsoncmg.com/images/excA_9780201633610/elementLinks/pg87fig01.jpg)
 
-> 8. Recursos
+> 8. Recursos;
 "Un ejemplo de **Abstract Factory** se ve en el juego popular de _Super_ _Mario_ _Bros_ _Maker_ y su evolución en el tiempo, enfocado en el ámbito visual donde se combina gráficos, por temas  de distintas dispositivos en los que puede jugar _Mario_ _Bros_, por ejemplo las tuberías, las monedas etc."
 "Otro ejemplo podría ser como las aplicaciones cambien de visualización (día o noche)"
  
