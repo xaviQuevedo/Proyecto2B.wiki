@@ -46,7 +46,7 @@ Los patrones de **creación** tiene como finalidad la creación de objetos y dic
 
 > 7. Estructura UML;
 
-> Se presenta el diagrama UML ![UML "Singleton"](https://www.tutorialspoint.com/design_pattern/images/abstractfactory_pattern_uml_diagram.jpg)
+> Se presenta el diagrama UML ![UML "Singleton"](https://www.tutorialspoint.com/design_pattern/images/singleton_pattern_uml_diagram.jpg)
 > Un ejemplo seria el siguiente en el cual se distingue la dado que 
 
 
