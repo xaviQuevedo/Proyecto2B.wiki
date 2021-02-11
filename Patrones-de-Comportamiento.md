@@ -25,9 +25,9 @@ Los patrones de *comportamiento* se pueden interpretar como una solución enfoca
 > Interpreter
 
 > 2. Nivel de aplicación; 
-> Clases
-=======
-> 3. Definición; 
+> Clases  
+
+> 3. Definición(); 
 > Es un patrón que garantiza que una clase "objeto" tenga una única instancia, proporcionando un acceso global a la clase instanciada.
 
 > 4. Donde utilizarlo; 
