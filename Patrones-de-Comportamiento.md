@@ -16,8 +16,28 @@ Los patrones de *comportamiento* se pueden interpretar como una solución enfoca
 > Nos permite recuperar estados de un objeto partiendo del estado anterior.
 
 > 6. Inconvenientes;
-> Se crean sistemas altamente dependientes; por ejemplo cuando se añade un nuevo o se cambian los productos que existen afecta a las familias de productos ya creadas."
+> Al tener sistemas grandes con bastante información guardada, seria muy costoso recuperar consumiendo recursos, tiempo etc.
 
-> 7. Estructura UML
+> 7. Estructura UML;
 > Se presenta el diagrama UML ![UML "Memento"](https://www.tutorialspoint.com/design_pattern/images/memento_pattern_uml_diagram.jpg)
- 
+ ========================================================
+> 1. Nombre; 
+> Interpreter
+
+> 2. Nivel de aplicación; 
+> Clases
+=======
+> 3. Definición; 
+> Es un patrón que garantiza que una clase "objeto" tenga una única instancia, proporcionando un acceso global a la clase instanciada.
+
+> 4. Donde utilizarlo; 
+> Un ejemplo de utilización puede ser para registros de información por ejemplo los "logs" de un sistema, colas de impresión 
+
+> 5. Beneficios; 
+> Mayor control de acceso a recursos compartido (archivos, bases de datos etc.)
+
+> 6. Inconvenientes; 
+> Al tener que instanciar las variables globales, se puede caer instanciaciones innecesarias (consumo de cache.
+
+> 7. Estructura UML;
+> Se presenta el diagrama UML ![UML "Singleton"](https://www.tutorialspoint.com/design_pattern/images/singleton_pattern_uml_diagram.jpg)
