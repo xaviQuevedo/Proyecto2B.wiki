@@ -19,7 +19,8 @@ Los patrones de *comportamiento* se pueden interpretar como una solución enfoca
 > Al tener sistemas grandes con bastante información guardada, seria muy costoso recuperar consumiendo recursos, tiempo etc.
 
 > 7. Estructura UML;
-> Se presenta el diagrama UML ![UML "Memento"](https://www.tutorialspoint.com/design_pattern/images/memento_pattern_uml_diagram.jpg)
+> Se presenta el diagrama UML ![UML "Memento"](https://www.tutorialspoint.com/design_pattern/images/memento_pattern_uml_diagram.jpg).
+
  ========================================================
 > 1. Nombre; 
 > Interpreter
@@ -27,7 +28,7 @@ Los patrones de *comportamiento* se pueden interpretar como una solución enfoca
 > 2. Nivel de aplicación; 
 > Clases  
 
-> 3. Definición(); 
+> 3. Definición(com`ñee); 
 > Es un patrón que garantiza que una clase "objeto" tenga una única instancia, proporcionando un acceso global a la clase instanciada.
 
 > 4. Donde utilizarlo; 
