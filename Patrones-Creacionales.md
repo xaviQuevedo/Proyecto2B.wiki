@@ -1,4 +1,4 @@
-Los patrones de **creación** tiene como finalidad la creación de objetos y dichos  independientes de las clases abstractas.
+Los patrones de **creación** proporciona diferentes maneras de la creación de objetos.
 
 > 1. Nombre; 
 > Abstract Factory
