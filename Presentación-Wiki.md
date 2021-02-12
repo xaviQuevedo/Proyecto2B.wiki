@@ -1,6 +1,6 @@
-# Materia: Arquitectura de aplicaciones (Ciclo académico: Octubre 2020 - Febrero 2021)
+# Materia: Arquitectura de aplicaciones
 # Docente: Jorge López
-## Autor: Xavier Quevedo
+# Autor: Xavier Quevedo
 
 La presente WIKI, se enfoca a recopilar información sobre los patrones de diseño como grandes categorías tenemos a los **Creacionales**, **Estructurales** y de **Comportamiento.**
 
