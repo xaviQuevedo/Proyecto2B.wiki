@@ -45,6 +45,5 @@ Los patrones de **creación** proporciona diferentes maneras de la creación de 
 
 > Al tener que instanciar las variables globales, se puede caer instanciaciones innecesarias (consumo de cache).
 
-> 7. Estructura UML;
-
+> 7. Estructura UML
 > Se presenta el diagrama UML ![UML "Singleton"](https://www.tutorialspoint.com/design_pattern/images/singleton_pattern_uml_diagram.jpg)
