@@ -1,4 +1,4 @@
-Los patrones de *comportamiento* se pueden interpretar como una solución enfocado a los aspectos de interacción y responsabilidades entre _clases y _objetos._
+Los patrones de *comportamiento* se pueden interpretar como una solución enfocado a los aspectos de interacción y responsabilidades entre _clases_ y _objetos._
 
 > 1. Nombre; 
 > Memento
