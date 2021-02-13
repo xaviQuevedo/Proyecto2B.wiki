@@ -41,7 +41,8 @@ Los patrones de **creación** proporciona diferentes maneras de la creación de 
 > 5. Beneficios; 
 > Mayor control de acceso a recursos compartido (archivos, bases de datos etc.)
 
-> 6. Inconvenientes; 
+> 6. Inconvenientes;
+> No permite que las ejecuciones sean en paralelo, dado que enfoca a los recursos compartidos impidiendo que se haga de forma paralela, disminuyendo la capacidad de la aplicación generando cuellos de botellas.
 
 > Al tener que instanciar las variables globales, se puede caer instanciaciones innecesarias (consumo de cache).
 
