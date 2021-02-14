@@ -26,7 +26,8 @@ Se selecciono una plantilla, para dar explicación e intentar abarcar lo mas ese
  > 8.5. https://profile.es/blog/patrones-de-diseno-de-software/
 
 > El lenguaje de programación seleccionado es Python para explicar los 3 patrones **Singleton** , **Adapter** y **Memento.**
-
+> Singleton https://puropython.blogspot.com/2016/09/el-patron-singleton-o-una-instanciar.html
+> Adapter 
 ## Estructura de la wiki
 1. Creacionales
    > **Abstract Factory** y **Singleton**
