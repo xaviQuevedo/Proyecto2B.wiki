@@ -24,6 +24,8 @@ Se selecciono una plantilla, para dar explicación e intentar abarcar lo mas ese
  > 8.4. Libro desde donde partieron los patrones de diseño [Libro](https://www.amazon.es/gp/product/0201633612/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&tag=mangelsnc-21&camp=3638&creative=24630&linkCode=as2&creativeASIN=0201633612&linkId=73d634e9da1ed8893b04b2a312992ecf).
 
  > 8.5. https://profile.es/blog/patrones-de-diseno-de-software/
+ > 8.6. https://sourcemaking.com/design_patterns/
+ > 8.7. https://refactoring.guru/es/design-patterns
 
 > El lenguaje de programación seleccionado es Python. A continuación se presentan los patrones seleccionados y su código.
 > **Singleton** y patrón **Decorator** Enlace = https://puropython.blogspot.com/2016/09/el-patron-singleton-o-una-instanciar.html
