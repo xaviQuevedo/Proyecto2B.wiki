@@ -27,7 +27,7 @@ Se selecciono una plantilla, para dar explicación e intentar abarcar lo mas ese
 
 > El lenguaje de programación seleccionado es Python. A continuación se presentan los patrones seleccionados y su código.
 > **Singleton** y patrón **Decorator** Enlace = https://puropython.blogspot.com/2016/09/el-patron-singleton-o-una-instanciar.html
-> **Adapter** 
+> **Memento** Enlace = https://www.geeksforgeeks.org/memento-method-python-design-patterns/
 ## Estructura de la wiki
 1. Creacionales
    > **Abstract Factory** y **Singleton**
