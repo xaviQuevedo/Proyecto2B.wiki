@@ -23,13 +23,13 @@ Los patrones de *comportamiento* se pueden interpretar como una solución enfoca
 
  ========================================================
 > 1. Nombre; 
-> Interpreter
+> Chain of Responsibility
 
 > 2. Nivel de aplicación; 
-> Clases  
+> Objetos
 
 > 3. Definición; 
-> Permite la representación gramática a través del uso de reglas gramaticales y sus interpretaciones. Cada regla es representada como una clase.
+> Permite pasar solicitudes a lo largo de la cadena de controladores.
 
 > 4. Donde utilizarlo(Modificar); 
 > Un ejemplo de utilización puede ser para registros de información por ejemplo los "logs" de un sistema, colas de impresión 
@@ -41,4 +41,4 @@ Los patrones de *comportamiento* se pueden interpretar como una solución enfoca
 > Al tener que instanciar las variables globales, se puede caer instanciaciones innecesarias (consumo de cache.
 
 > 7. Estructura UML(Modificar);
-> Se presenta el diagrama UML ![UML "Interpreter"](https://sourcemaking.com/files/v2/content/patterns/Interpreter1.png).
+> Se presenta el diagrama UML ![UML "Chain of responsability"](https://media.geeksforgeeks.org/wp-content/uploads/desigmpatternuml1.png).
